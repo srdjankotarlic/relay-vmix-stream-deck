@@ -16,7 +16,7 @@ The installer requires Stream Deck 7.1 or later, macOS 13 or later or Windows 10
 
 ## Premium
 
-**[Get the Studio bundle for $5 once](https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=691585)**. Includes all five Premium Stream Deck plug-ins plus ProTimer, PPTBridge SK and Kyron Studio. After payment verification, a read-only GitHub invitation is sent to your personal account.
+**[Get all five Premium plug-ins for $10 once](https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=691591)**. Includes Orbit Desk, Cipher OBS, Relay vMix, Prism Resolume and Peach Cut. After payment verification, your personal GitHub account receives a read-only download invitation.
 
 The full edition contains 120 presets in the same visual style, including 60 animated and 60 static designs.
 
